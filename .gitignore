@@ -1,0 +1,11 @@
+# Java build files
+**/target/
+
+# Eclipse / STS files
+**/.metadata/
+**/.settings/
+**/.classpath
+**/.project
+
+# Logs
+*.log
